@@ -7,7 +7,7 @@
 
 #Projects
 
-Jojo: Memory roadtrip w/my96 yo grandmother. Audio mapping.
+Jojo: Memory roadtrip w/my96 yo grandmother. Audio mapping. Maybe tool as platform; story as use case. 
 
 Kelly: Collaborative OA repo for syllabi
 
