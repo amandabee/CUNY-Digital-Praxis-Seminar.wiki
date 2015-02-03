@@ -38,3 +38,6 @@ Tessa: Ongoing fashion archive; digital artifacts from across social media platf
 Renzo: Map of Tokyo, real and fictional history
 
 Daria: fully digitized, hml tagged HUAC records for search, network analysis, computational linguistics. 
+
+
+Access to http://www.pluralsight.com/?v=a?
