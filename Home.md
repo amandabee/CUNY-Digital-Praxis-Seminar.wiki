@@ -57,10 +57,13 @@ I've reorganized the broad category, with some projects appearing twice. Feel fr
 
 
 
-Erin: Social paper: networked space for archiving academic writing and feedback.
+
+
+
+_Erin: Social paper: networked space for archiving academic writing and feedback._
 
 
 
 
 
-Access to http://www.pluralsight.com/?v=a? (too expensive... use http://www.lynda.com/ instead) 
+**NB: Access to http://www.pluralsight.com/?v=a? (too expensive... use http://www.lynda.com/ instead) **
