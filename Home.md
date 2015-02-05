@@ -45,7 +45,7 @@ I've reorganized the broad category, with some projects appearing twice. Feel fr
 
 * James: CUNY-Cast lightweight podcasting initiative inside the commons. 
 
-* Yu Gin: DH in East Asian countries, Japan Korea and Taiwan. DH Conference/knowledge exchange.
+* You Gene: DH in East Asian countries, Japan Korea and Taiwan. DH Conference/knowledge exchange.
 
 * Martha: DH based interactive repo for course work pioneering mother studies as academic degree w/conception, birth caregiving #momsrock
 
