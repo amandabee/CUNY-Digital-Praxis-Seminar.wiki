@@ -1,11 +1,11 @@
 #Pitches
 
-* Tessa and Min
-* Liam
-* Chris V.
-* Martha
-* Kelly
-* Jojo
+* Tessa and Min (Fashion)
+* Liam (Social Citation)
+* Chris V. (Text analysis)
+* Martha (Motherhood Studies)
+* Kelly (Collaborative Syllabi)
+* Jojo (Audio Mapping)
 
 
 
