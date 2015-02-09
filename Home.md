@@ -5,7 +5,7 @@
 * Chris V. (Text analysis)
 * Martha (Motherhood Studies)
 * Kelly (Collaborative Syllabi)
-* Jojo (Audio Mapping)
+* Jojo (Memory Mapping)
 * Steve (Visualizing the Modern Fairy Tale)
 
 
