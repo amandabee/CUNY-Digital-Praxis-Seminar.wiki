@@ -1,14 +1,21 @@
 #Pitches
 
+Archiving
 * Tessa and Min (Fashion)
-* Liam (Social Citation)
-* Chris V. (Text analysis)
-* Martha (Motherhood Studies)
-* Kelly (Collaborative Syllabi)
-* Jojo (Memory Mapping)
-* Steve (Visualizing the Modern Fairy Tale)
-* James (CUNYCast -[Download Proposal](https://www.dropbox.com/s/5wl16bn6vjwnz28/James%20Mason%20Final%20Project.docx?dl=0) )
 * Daria (Digitizing HUAC)
+
+Community
+* Liam (Social Citation)
+* Kelly (Collaborative Syllabi)
+* James (CUNYCast -[Download Proposal](https://www.dropbox.com/s/5wl16bn6vjwnz28/James%20Mason%20Final%20Project.docx?dl=0) )
+
+Distant Reading
+* Martha (Motherhood Studies)
+* Steve (Visualizing the Modern Fairy Tale)
+* Chris V. (Text analysis)
+
+Mapping
+* Jojo (Memory Mapping)
 
 
 #Roles
