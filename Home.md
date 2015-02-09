@@ -8,6 +8,7 @@
 * Jojo (Memory Mapping)
 * Steve (Visualizing the Modern Fairy Tale)
 * James (CUNYCast)
+* Daria (Digitizing HUAC)
 
 
 #Roles
