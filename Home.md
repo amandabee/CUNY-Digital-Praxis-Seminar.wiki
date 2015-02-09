@@ -7,7 +7,7 @@
 * Kelly (Collaborative Syllabi)
 * Jojo (Memory Mapping)
 * Steve (Visualizing the Modern Fairy Tale)
-* James (CUNYCast)
+* James (CUNYCast -[Download Proposal](https://www.dropbox.com/s/5wl16bn6vjwnz28/James%20Mason%20Final%20Project.docx?dl=0) )
 * Daria (Digitizing HUAC)
 
 
