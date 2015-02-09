@@ -7,6 +7,7 @@
 * Kelly (Collaborative Syllabi)
 * Jojo (Memory Mapping)
 * Steve (Visualizing the Modern Fairy Tale)
+* James (CUNYCast)
 
 
 #Roles
@@ -54,7 +55,7 @@ I've reorganized the broad category, with some projects appearing twice. Feel fr
 
 * Chris M: Critical digital pedagogy -- using digital history projects to train instructors and learners.
 
-* James: CUNY-Cast lightweight podcasting initiative inside the commons. 
+* James: CUNYCast. A lightweight podcasting initiative built inside the Academic Commons. 
 
 * You Gene: DH in East Asian countries, Japan Korea and Taiwan. DH Conference/knowledge exchange.
 
