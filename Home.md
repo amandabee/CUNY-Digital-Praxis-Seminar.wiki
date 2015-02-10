@@ -11,7 +11,7 @@ Community
 
 Distant Reading
 * Martha (Motherhood Studies) [Proposal PDF](https://drive.google.com/file/d/0B9RHplDam8yeR2N5M1Jsc0d4aU0/view?usp=sharing) or [watch on YouTube](https://www.youtube.com/watch?v=P-Jh62xELqY&feature=youtu.be) 
-DH Tweet: "Archiving, Community Building, Data Mapping: big ideas inhabit space online & change the way we think"
+DH Tweet: "Archiving, Community Building, Data Mapping: big ideas inhabit space online & change the way we think"#HackingJuneCleaver
 * Steve (Visualizing the Modern Fairy Tale)
 * Chris V. (Text analysis)
 
