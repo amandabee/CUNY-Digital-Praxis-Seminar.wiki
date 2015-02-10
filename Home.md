@@ -10,7 +10,7 @@ Community
 * James (CUNYCast -[Download Proposal](https://www.dropbox.com/s/5wl16bn6vjwnz28/James%20Mason%20Final%20Project.docx?dl=0) )
 
 Distant Reading
-* Martha (Motherhood Studies)
+* Martha (Motherhood Studies) [Proposal PDF](https://drive.google.com/file/d/0B9RHplDam8yeR2N5M1Jsc0d4aU0/view?usp=sharing) or watch on YouTube youtu.be/P-Jh62xELqY  
 * Steve (Visualizing the Modern Fairy Tale)
 * Chris V. (Text analysis)
 
