@@ -16,6 +16,7 @@ Distant Reading
 
 Mapping
 * Jojo (Memory Mapping)
+* Renzo (Tokyo)
 
 
 #Roles
