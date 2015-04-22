@@ -1,6 +1,6 @@
-### Press Release: For Immediate Release
-### Contact: 
-### Photos: 
+#### Press Release: For Immediate Release
+#### Contact: 
+#### Photos: 
 
 # Digital Praxis Project Launch
 
@@ -16,6 +16,6 @@ CUNYcast is online radio allowing people to stream audio using original content.
 
 TANDEM brings the data of text and image to any interested user, be they DH scholar, advertiser, or archivist. Upload a graphic: TANDEM will give you the data you need within a single web application so you don't need to learn to code. TANDEM combines tech that requires knowledge of the command line into a platform that supports complex data. TANDEM will bring computer vision and complex natural language processing more seamlessly to the humanities landscape.
 
-NYC Fashion Index provides a dynamic archive of fashion imagery #NYCfashionindex gamifies the indexing process and turns the user into a curator Over time #NYCfashionindex will offer a deeper historical context The NYFI PR: emphasize active participation, the pervasiveness of fashion & soc. media in nyc
+NYC Fashion Index provides a dynamic archive of fashion imagery #NYCfashionindex gamifies the indexing process and turns the user into a curator Over time #NYCfashionindex will offer a deeper historical context The NYFI PR: emphasize active participation, the pervasiveness of fashion and social media in New York City.
 
 
