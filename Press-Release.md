@@ -6,9 +6,9 @@
 
 CUNY Graduate Center, New York, NY:
 
-Come to The Graduate Center, 5th Avenue between 34th and 35th, to witness the launch of four new digital humanities projects: Digital HUAC, NYC Fashion Index, TANDEM, and CUNYcast. These four projects exemplify the remarkable innovation that can happen in the crucible of a semester. 
+May 19th, 4:15, Room 9205. Come to [The Graduate Center](http://www.gc.cuny.edu/Home), 5th Avenue between 34th and 35th, to witness the launch of four new digital humanities projects: [Digital HUAC](http://www.digitalhuac.com/), [NYC Fashion Index](http://nycfashionindex.com/), [TANDEM](http://dhtandem.com/tandem), and [CUNYcast](http://cunycast.net/). These four projects exemplify the remarkable innovation that can happen in the crucible of a semester. 
 
-Sponsored by the inimitable Digital GC, the launch will include presentations from the GC Digital Fellows, Provost's Digital Innovation Grant Winners, Futures Initiative, New Media Lab, and GC Library. 
+Sponsored by [The Digital GC](http://gcdi.commons.gc.cuny.edu/) the launch will include presentations from the [GC Digital Fellows](http://digitalfellows.commons.gc.cuny.edu/), [Provost's 2014-15 Digital Innovation Grant Winners](http://www1.cuny.edu/mu/forum/2014/11/03/gc-names-winners-of-2014-2015-provosts-digital-innovation-grants/), [Futures Initiative](http://www.gc.cuny.edu/Page-Elements/Academics-Research-Centers-Initiatives/Initiatives-and-Committees/The-Futures-Initiative), New Media Lab, and GC Library. 
 
 A brief introduction to projects on the docket:
 
