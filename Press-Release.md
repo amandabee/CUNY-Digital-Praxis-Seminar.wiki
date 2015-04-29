@@ -1,6 +1,6 @@
 #### Press Release: For Immediate Release
 #### Contact: 
-#### websites: [Digital HUAC](http://www.digitalhuac.com/), [NYC Fashion Index](http://nycfashionindex.com/), [TANDEM](http://dhtandem.com/tandem)[CUNYcast](http://cunycast.net/)
+#### websites: [Digital HUAC](http://www.digitalhuac.com/), [NYC Fashion Index](http://nycfashionindex.com/), [TANDEM](http://dhtandem.com/tandem), [CUNYcast](http://cunycast.net/)
 #### Photos:
 
 # Digital Praxis Project Launch
