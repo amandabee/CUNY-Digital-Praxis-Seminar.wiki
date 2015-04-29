@@ -1,6 +1,7 @@
 #### Press Release: For Immediate Release
 #### Contact: 
-#### Photos: [GC Library](http://gclibrary.commons.gc.cuny.edu/)
+#### websites: [Digital HUAC](http://www.digitalhuac.com/), [NYC Fashion Index](http://nycfashionindex.com/), [TANDEM](http://dhtandem.com/tandem)[CUNYcast](http://cunycast.net/)
+#### Photos:
 
 # Digital Praxis Project Launch
 
