@@ -1,6 +1,6 @@
 #### 
 Press Release: For Immediate Release  
-**Contacts: [Juliana Son](julianason@gmail.com),[Renzo Adler](adlerrenzo@gmail.com), [Jojo Karlin](jojo.karlin@gmail.com), [Martha Joy Rose](marthajoyrose@gmail.com)**  
+**Contacts: [Juliana Son](julianason@gmail.com), [Renzo Adler](adlerrenzo@gmail.com), [Jojo Karlin](jojo.karlin@gmail.com), [Martha Joy Rose](marthajoyrose@gmail.com)**  
 **Websites: [Digital HUAC](http://www.digitalhuac.com/), [NYC Fashion Index](http://nycfashionindex.com/), [TANDEM](http://dhtandem.com/tandem), [CUNYcast](http://cunycast.net/)**  
 **Public course blog: http://dhpraxis14.commons.gc.cuny.edu/**  
 **Course Hashtag: [#dhpraxis14](<a class="twitter-timeline" href="https://twitter.com/hashtag/dhpraxis14" data-widget-id="593423242657976320">#dhpraxis14 Tweets</a>
