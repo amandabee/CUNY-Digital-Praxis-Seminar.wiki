@@ -15,6 +15,7 @@ New York, NY- On May 19, 2015, students at the Graduate Center will launch four 
 
 Sponsored by [The Digital GC](http://gcdi.commons.gc.cuny.edu/) the launch will include presentations from the [GC Digital Fellows](http://digitalfellows.commons.gc.cuny.edu/), [Provost's 2014-15 Digital Innovation Grant Winners](http://www1.cuny.edu/mu/forum/2014/11/03/gc-names-winners-of-2014-2015-provosts-digital-innovation-grants/), [Futures Initiative](http://www.gc.cuny.edu/Page-Elements/Academics-Research-Centers-Initiatives/Initiatives-and-Committees/The-Futures-Initiative), [New Media Lab](http://newmedialab.cuny.edu/), and [GC Library](http://gclibrary.commons.gc.cuny.edu/). 
 
+This event showcases four entries into a public dialogue on the use of digital tools in and around the academy. Conceived in this course, each project has goals the extend far beyond the classroom. 
 A brief introduction to projects on the docket:
 
 @digitalHUAC
@@ -35,7 +36,6 @@ During the Fall 2014 semester, students explored the landscape of the digital hu
 
 The spring term is inspired by the work of the Praxis Program at the University of Virginia, and made possible by support from the Graduate Center Provost’s Office and the GC Digital Fellows Program.
 
-This event showcases four entries into a public dialogue on the use of digital tools in and around the academy. Conceived in this course, each project has goals the extend far beyond the classroom. 
 
 <b>Event details:</b>  
 Tuesday, May 19, 2015, 4:15 pm  
