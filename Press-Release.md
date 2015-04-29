@@ -27,4 +27,10 @@ NYC Fashion Index provides a dynamic archive of fashion imagery. #NYCfashioninde
 
 The DH Praxis course description addresses its goals as follows: Aiming to ensure that new students begin thinking about digital scholarship and teaching from the moment they enter the Graduate Center, this year-long sequence of two three-credit courses introduces students to the landscape of digital humanities tools and methods through readings and classroom and online discussions, lectures offered by prominent scholars and technologists, hands-on workshops, and collaborative projects. Students enrolled in the two-course sequence will complete their first year at the GC having been introduced to a broad range of ways to critically evaluate and to incorporate digital technologies into their academic research and teaching. In addition, they will have explored both the general field and a particular area of digital scholarship and/or pedagogy of interest to them, produced a digital project in collaboration with fellow students, and established a digital portfolio that can be used to display their work.
 
+During the Fall 2014 semester, students explored the landscape of the digital humanities, exploring a range of ways of approaching DH work and coming up with potential projects to create. In Spring 2015, we have put those proposals into action by taking, as our goal, the production of a small number of those projects by the end of the semester. Students will split into teams and, by the end of the semester, create proofs of concept for DH projects. Students have gained hands-on experience in the planning, production, and dissemination of a digital humanities project and having picked up a variety of skills along the way. 
+
+The spring term is inspired by the work of the Praxis Program at the University of Virginia, and made possible by support from the Graduate Center Provost’s Office and the GC Digital Fellows Program.
+
+This event showcases four entries into a public dialogue on the use of digital tools in and around the academy. Conceived in this course, each project has goals the extend far beyond the classroom. 
+
 
