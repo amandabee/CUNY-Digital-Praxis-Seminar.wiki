@@ -37,9 +37,9 @@ The spring term is inspired by the work of the Praxis Program at the University 
 
 This event showcases four entries into a public dialogue on the use of digital tools in and around the academy. Conceived in this course, each project has goals the extend far beyond the classroom. 
 
-<b>Event details:</b>
-Tuesday, May 19, 2015, 4:15 pm
-[The Graduate Center](http://www.gc.cuny.edu/Home)
-365 Fifth Avenue between 34th and 35th Street, Room 9205
+<b>Event details:</b>  
+Tuesday, May 19, 2015, 4:15 pm  
+[The Graduate Center](http://www.gc.cuny.edu/Home)  
+365 Fifth Avenue between 34th and 35th Street, Room 9205  
 Open to the public
 
