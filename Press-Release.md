@@ -18,7 +18,7 @@ This event showcases four entries into a public dialogue on the use of digital t
 A brief introduction to projects on the docket:
 
 @digitalHUAC
-Digital HUAC radically reconsiders the online court document repository, offering the first fully searchable online collection of HUAC transcripts. Providing a standardized comprehensive corpus with keyword and structured search Digital HUAC aims next to develop an API for data export and a crowdsourcing platform for public scholarship.
+Digital HUAC seeks to transform the elusive House of Un-American Activities Committee testimonies into an accessible research environment. Through an online repository, users will be able to search across Digital HUAC's current collection of HUAC hearings. By including all of the HUAC records, tagged with standardized metadata, Digital HUAC aims to become the most comprehensive online repository with advanced search functionality. We also plan to develop an API for data export.
 
 @CUNYcast
 CUNYcast is online radio allowing people to stream audio using original content. Empowering a DH guerrilla broadcast community, CUNYcast ushers you from a beginner to a radio master! With thoughtful documentation they are opening internet radio protocols to all! Broadcast with them or start your station! CUNYcast zooms into THE FUTURE with great new shows, a mobile app, stations for other organizations and AWESOME workshops!
