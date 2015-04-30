@@ -18,17 +18,17 @@ This event showcases four entries into a public dialogue on the use of digital t
 A brief introduction to projects on the docket:
 
 @digitalHUAC
-Digital HUAC seeks to transform the elusive House of Un-American Activities Committee testimonies into an accessible research environment. Through an online repository, users will be able to search across Digital HUAC's current collection of HUAC hearings. By including all of the HUAC records, tagged with standardized metadata, Digital HUAC aims to become the most comprehensive online repository with advanced search functionality. We also plan to develop an API for data export.
+Digital HUAC seeks to transform the elusive House Un-American Activities Committee testimonies into an accessible research environment. Through an online repository, users will be able to search across Digital HUAC's current collection of HUAC hearings. By including all of the HUAC records, tagged with standardized metadata, Digital HUAC aims to become the most comprehensive online repository with advanced search functionality. We also plan to develop an API for data export. http://digitalhuac.com/
 
 @CUNYcast
-CUNYcast is online radio allowing people to stream audio using original content. Empowering a DH guerrilla broadcast community, CUNYcast ushers you from a beginner to a radio master! With thoughtful documentation they are opening internet radio protocols to all! Broadcast with them or start your station! CUNYcast zooms into THE FUTURE with great new shows, a mobile app, stations for other organizations and AWESOME workshops!
+CUNYcast is online radio allowing people to stream audio using original content. Empowering a DH guerrilla broadcast community, CUNYcast ushers you from a beginner to a radio master! With thoughtful documentation they are opening internet radio protocols to all! Broadcast with them or start your station! CUNYcast zooms into THE FUTURE with great new shows, a mobile app, stations for other organizations and AWESOME workshops! http://www.cunycast.net/
 
 @dhTANDEM
 TANDEM brings the data of text and image to any interested user, be she DH scholar, advertiser, or archivist. Upload a graphic: TANDEM will give you the data you need within a single web application so you don't need to learn to code. TANDEM combines tech that requires knowledge of the command line into a platform that supports complex data. TANDEM will bring computer vision and complex natural language processing more seamlessly to the humanities landscape.
 
 @NYCFashionIndex
 
-NYCFashionIndex scrapes fashion imagery from @instagram for interpretation and analysis, building a social archive of real fashion history.
+NYCFashionIndex scrapes fashion imagery from @instagram for interpretation and analysis, building a social archive of real fashion history. http://nycfashionindex.com/
 
 The DH Praxis course description addresses its goals as follows: Aiming to ensure that new students begin thinking about digital scholarship and teaching from the moment they enter the Graduate Center, this year-long sequence of two three-credit courses introduces students to the landscape of digital humanities tools and methods through readings and classroom and online discussions, lectures offered by prominent scholars and technologists, hands-on workshops, and collaborative projects. Students enrolled in the two-course sequence will complete their first year at the GC having been introduced to a broad range of ways to critically evaluate and to incorporate digital technologies into their academic research and teaching. In addition, they will have explored both the general field and a particular area of digital scholarship and/or pedagogy of interest to them, produced a digital project in collaboration with fellow students, and established a digital portfolio that can be used to display their work.
 
