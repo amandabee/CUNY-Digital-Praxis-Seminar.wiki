@@ -8,16 +8,16 @@ Digital Humanities Praxis is a two-course sequence that introduces students to t
 
 This year's DH Praxis projects are: 
 
-@DigitalHUAC: http://digitalhuac.com  
+**@DigitalHUAC: http://digitalhuac.com  **
 Consolidating thousands of hard-to-find #HUAC testimonies into a single, searchable, interactive archive. digitalhuac.com
 
-@CUNYCast: http://cunycast.net  
+**@CUNYCast: http://cunycast.net  **
 Broadcast classes, conversation & controversy with online radio at @GC_CUNY. Shout it out http://cunycast.net#CUNYcast #dhpraxis14
 
-@dhTANDEM: http://dhtandem.com  
+**@dhTANDEM: http://dhtandem.com  **
 Simplify text & image data generation with @dhTANDEM, a unified #Djangoapp that combines #OCR, #NLTK, and #OpenCV. 
 
-@NYCFashionIndex: http://nycfashionindex.com  
+**@NYCFashionIndex: http://nycfashionindex.com  **
 NYCFashionIndex scrapes fashion imagery from @instagram for tagging and analysis, building a real time social index of fashion. http://nycfashionindex.com/
 
 This event is sponsored by the Graduate Center Provost’s Office and the GC Digital Fellows Program.
