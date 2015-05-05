@@ -1,3 +1,51 @@
+http://piratepad.net/dhpraxis                           
+   
+Press Release: FOR IMMEDIATE RELEASE  
+
+Digital Praxis Project Launch at the Graduate Center, CUNY
+New York, NY 
+
+On May 19, 2015, students in the Digital Humanities Praxis course at the CUNY Graduate Center will launch four new projects. The evening will also include presentations from the Graduate Center's Digital Fellows, the Provost's 2014-15 Digital Innovation Grant Winners, the Futures Initiative, the New Media Lab, and the Graduate Center Library. 
+ 
+Digital Humanities Praxis is a two-course sequence that introduces students to the landscape of digital humanities tools and methods through readings, discussion, lectures, hands-on workshops, and culminates with students collaborating in groups over a single semester to build and launch working prototypes of Digital Humanities projects. 
+
+This year's DH Praxis projects are: 
+
+@DigitalHUAC: http://digitalhuac.com
+Consolidating thousands of hard-to-find #HUAC testimonies into a single, searchable, interactive archive. digitalhuac.com
+
+@CUNYCast: http://cunycast.net
+Broadcast classes, conversation & controversy with online radio at @GC_CUNY. Shout it out http://cunycast.net#CUNYcast #dhpraxis14
+
+Broadcast classes, conversation,controversy w/online radio at @GC_CUNY. Shout it out: http://cunycast.net#CUNYcast #dhpraxis14
+
+@dhTANDEM: http://dhtandem.com
+Simplify text & image data generation with @dhTANDEM, a unified #Djangoapp that combines #OCR, #NLTK, and #OpenCV.combines
+
+#Djangoapp that bundles #OCR #NLTK #OpenCV. Get text and image data fast at http://dhtandem.com
+
+@NYCFashionIndex: http://nycfashionindex.com
+@NYCFashionIndex
+NYCFashionIndex scrapes fashion imagery from @instagram for tagging and analysis, building a real time social index of fashion. http://nycfashionindex.com/
+
+We're building a social archive of real fashion history. http://nycfashionindex.com/
+
+This event is sponsored by the Graduate Center Provost’s Office and the GC Digital Fellows Program.
+
+Event details:
+Tuesday, May 19, 2015, 4:15 pm
+The Graduate Center
+365 Fifth Avenue between 34th and 35th Street
+Room 9205
+
+Open to the public
+
+Contacts: Juliana Son, Renzo Adler, Jojo Karlin, Martha Joy Rose
+Public course blog: http://dhpraxis14.commons.gc.cuny.edu/
+Course Hashtag: #dhpraxis14
+
+
+
 #### 
 Press Release: FOR IMMEDIATE RELEASE 
 **Contacts: [Juliana Son](julianason@gmail.com), [Renzo Adler](adlerrenzo@gmail.com), [Jojo Karlin](jojo.karlin@gmail.com), [Martha Joy Rose](marthajoyrose@gmail.com)**  
