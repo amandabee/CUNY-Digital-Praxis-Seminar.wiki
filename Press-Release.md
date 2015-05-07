@@ -31,7 +31,7 @@ Room 9205
 **Open to the Public**  
 
 Contact: Matthew Gold  
-Contact email: mgold@gc.cuny.edu 
+Contact email: mgold@gc.cuny.edu
 Public course blog: http://dhpraxis14.commons.gc.cuny.edu/  
 Course Hashtag: #dhpraxis14
 
